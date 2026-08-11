@@ -1,0 +1,6 @@
+polars
+duckdb
+azure-storage-blob
+pyarrow
+python-dotenv
+numpy
